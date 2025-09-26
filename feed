@@ -1,0 +1,241 @@
+# insta-feed
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram UI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+      max-width: 400px;
+      margin: auto;
+      border: 1px solid #ddd;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+    }
+
+    .header h1 {
+      font-family:'Instagram Sans',cursive;
+      font-size: 26px;
+    }
+
+    .header-icons i {
+      margin-left: 18px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* Stories */
+    .stories {
+      display: flex;
+      overflow-x: auto;
+      padding: 10px;
+      border-bottom: 1px solid #efefef;
+    }
+
+    .story {
+      text-align: center;
+      margin-right: 12px;
+    }
+
+    .story img {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      border: 3px solid #e1306c;
+      padding: 2px;
+    }
+
+    .story p {
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    /* Post */
+    .post-header {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+    }
+
+    /* Profile avatar with same border as stories */
+    .profile-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+    }
+
+    .profile-avatar img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    .profile-info {
+      flex-grow: 1;
+    }
+
+    .username {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .post-time {
+      font-size: 12px;
+      color: #8e8e8e;
+    }
+
+    .more-options {
+      background: none;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .post-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .post-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+    }
+
+    .left-actions i {
+      font-size: 22px;
+      margin-right: 15px;
+      cursor: pointer;
+    }
+
+    .right-action i {
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .likes {
+      font-weight: bold;
+      padding: 0 12px;
+    }
+
+    .caption {
+      padding: 0 12px 12px;
+    }
+
+    .caption b {
+      margin-right: 5px;
+    }
+
+    /* Navigation Bar */
+    .navigation {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 50px;
+      border-top: 1px solid #dbdbdb;
+      background-color: white;
+      position: sticky;
+      bottom: 0;
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      font-size: 24px;
+      color: #262626;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1>Instagram</h1>
+    <div class="header-icons">
+      <i class="fa-regular fa-heart"></i>
+      <i class="fa-regular fa-paper-plane"></i>
+    </div>
+  </div>
+
+  <!-- Stories -->
+  <div class="stories">
+    <div class="story">
+      <img src="love.webp" alt="story">
+      <p>Your story</p>
+    </div>
+    <div class="story">
+      <img src="hema.jpg" alt="hannah">
+      <p>hannah</p>
+    </div>
+    <div class="story">
+      <img src="cartoon.jpg" alt="senorita">
+      <p>senorita</p>
+    </div>
+    <div class="story">
+      <img src="ps.jpg" alt="joo">
+      <p>joo_joyz</p>
+    </div>
+  </div>
+
+  <!-- Post -->
+  <div class="post-header">
+    <div class="profile-avatar">
+      <img src="sunrise.jpeg" alt="profile">
+    </div>
+    <div class="profile-info">
+      <div class="username">naturalphography</div>
+      <div class="post-time">6 minutes ago</div>
+    </div>
+    <button class="more-options"><i class="fas fa-ellipsis-v"></i></button>
+  </div>
+
+  <div class="post-img">
+    <!-- Leopard Image -->
+    <img src="leopard.png" alt="Leopard">
+  </div>
+
+  <div class="post-actions">
+    <div class="left-actions">
+      <i class="fa-regular fa-heart"></i>
+      <i class="fa-regular fa-comment"></i>
+      <i class="fa-regular fa-paper-plane"></i>
+    </div>
+    <div class="right-action">
+      <i class="fa-regular fa-bookmark"></i>
+    </div>
+  </div>
+
+  <p class="likes">86 likes</p>
+  <p class="caption"><b>naturalphography</b> The fast runner...</p>
+
+  <!-- Navigation Bar -->
+  <div class="navigation">
+    <button class="nav-btn"><i class="fas fa-home"></i></button>
+    <button class="nav-btn"><i class="fas fa-search"></i></button>
+    <button class="nav-btn"><i class="fas fa-plus-square"></i></button>
+    <button class="nav-btn"><i class="fa-regular fa-square"></i></button>
+    <button class="nav-btn"><i class="far fa-user"></i></button>
+  </div>
+</body>
+</html>
